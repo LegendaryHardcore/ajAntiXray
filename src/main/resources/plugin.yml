@@ -1,6 +1,6 @@
 main: us.ajg0702.antixray.Main
 name: ${pluginName}
-author: ajgeiss0702
+author: ajgeiss0702, thowan-codes
 api-version: 1.21
 description: ${description}
 version: ${version}
@@ -19,4 +19,7 @@ commands:
 permissions:
   ajaxr.notify:
     description: Players with this permission will recieve notifications when someone is being suspicious.
+    default: op
+  ajaxr.exempt:
+    description: Players with this permission will not set off notifications
     default: op
